@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Lê Quang Huy
+- Mã học viên: 2A202603470
+- Lớp: Track 1
+- Sản phẩm AI: SổSạch, công cụ nhận ảnh hoặc file hóa đơn đầu vào, rà mã số thuế và nhập liệu cho các đơn vị kế toán dịch vụ (đơn vị "1 việc" là xử lý hoàn chỉnh 1 hóa đơn).
+- Nguồn số liệu: Đề bài 1 · SổSạch
 
 | Phần | Ở đâu |
 |---|---|
